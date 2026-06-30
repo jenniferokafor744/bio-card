@@ -1,0 +1,215 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #1f2937;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.form-card,
+.bio-card {
+  background: white;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+  margin-bottom: 25px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  background: #e8efff;
+  color: #3157c8;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.heading h1,
+.bio-card h1 {
+  margin: 0 0 10px;
+}
+
+.heading p,
+.greeting {
+  color: #667085;
+  line-height: 1.6;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5dbe5;
+  border-radius: 10px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #4f46e5;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.primary-button,
+.secondary-button {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primary-button {
+  border: none;
+  background: #4f46e5;
+  color: white;
+}
+
+.primary-button:hover {
+  background: #4338ca;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  padding: 10px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.bio-card {
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  border: 3px solid;
+  border-radius: 18px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card-accent {
+  display: none;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  margin: 8px auto 18px;
+  border: 4px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.greeting {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.bio-card h1 {
+  margin: 0 0 12px;
+  color: white;
+  font-size: 30px;
+}
+
+.role {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.18);
+  color: white !important;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.fact-box {
+  margin: 25px 0;
+  padding: 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f2937;
+  text-align: left;
+}
+
+.fact-box span {
+  color: #667085;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.fact-box p {
+  margin: 8px 0 0;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.secondary-button {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 10px;
+  background: white;
+  color: #1f2937;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.secondary-button:hover {
+  background: #f3f4f6;
+}
+
+@media (max-width: 500px) {
+  .form-card,
+  .bio-card {
+    padding: 24px;
+  }
+}
